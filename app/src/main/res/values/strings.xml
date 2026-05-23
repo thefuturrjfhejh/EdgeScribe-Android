@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EdgeScribe</string>
+    <string name="accessibility_service_name">EdgeScribe Accessibility</string>
+    <string name="accessibility_service_description">Lets EdgeScribe paste transcripts into the currently focused text field and respond to optional hardware key triggers.</string>
+</resources>

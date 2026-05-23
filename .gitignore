@@ -1,0 +1,10 @@
+﻿local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+release-assets/
+*.iml
+.DS_Store
+Thumbs.db
+
